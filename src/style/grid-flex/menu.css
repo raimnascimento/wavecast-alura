@@ -1,0 +1,14 @@
+.menu-lateral {
+    display: grid;
+    grid-template-rows: repeat(3, auto) 1fr; /* repeat siginifca que vc quer 3 linhas com o valor auto*/
+    row-gap: 2rem;
+}
+
+.menu-lateral__logo {
+    justify-self: center;
+}
+
+.menu-lateral__link button {
+    display: flex;
+    align-items: center;
+}
